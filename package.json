@@ -1,0 +1,39 @@
+{
+  "name": "dsh-model-watch",
+  "version": "0.1.0",
+  "description": "Detect models a provider has published since DSH was built, and sync them into the DSH model list — with notifications.",
+  "type": "module",
+  "bin": {
+    "dsh-model-watch": "bin/dsh-model-watch.mjs"
+  },
+  "exports": {
+    ".": "./lib/index.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint:parse": "node --check bin/dsh-model-watch.mjs && node --check lib/cli.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "opencode",
+    "pi-ai",
+    "model-catalog",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dongwq66631/dsh-model-watch.git"
+  },
+  "license": "MIT"
+}
